@@ -48,8 +48,8 @@ const histoireQuestions = [
             'Création du premier code national de la faluche',
             'Naissance de Katana',
             'Journée internationale des droits des femmes',
-            'rien',
-            '' ],
+            'rien'
+        ],
         wrongMessage: "C'est la date de la création du premier code national de la faluche."
     },
 
@@ -63,5 +63,6 @@ const histoireQuestions = [
     
     */
 ];
+
 
 export default histoireQuestions;
